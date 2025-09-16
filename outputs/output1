@@ -1,0 +1,414 @@
+1️⃣ Getting similar tickets for: 'Event invitation is not showing up in the attendee's calendar'
+✅ Found 8 similar tickets
+
+2️⃣ Analyzing with NVIDIA Nemotron-Nano-9B-v2
+📊 Including vector embeddings and similarity metrics...
+Status Code: 200
+✅ Analysis Complete!
+🔍 Vector-enhanced analysis performed
+🎯 Recommendation: REFER_EXISTING
+📊 Confidence: 0.78
+💬 Explanation: All retrieved tickets share identical symptoms (event invitation not appearing in calendar) and resolution (fixed iCal attachment generatioon). While similarity scores (0.762-0.764) fall in the moderate range rather than duplicate threshold (>0.85), the low vector distance (0.236-0.238) and cnonsistent resolution pattern indicate this is likely the same underlying issue. Multiple resolved tickets confirm this fix works.
+🎬 Suggested Action: Verify if the event invitation includes a properly generated iCal attachment. Check email settings or calendar integration configuratiions.
+
+1️⃣ Getting similar tickets for: 'idea voting not working properly'
+✅ Found 8 similar tickets
+
+2️⃣ Analyzing with NVIDIA Nemotron-Nano-9B-v2
+📊 Including vector embeddings and similarity metrics...
+Status Code: 200
+✅ Analysis Complete!
+🔍 Vector-enhanced analysis performed
+🎯 Recommendation: REFER_EXISTING
+📊 Confidence: 0.78
+💬 Explanation: All retrieved tickets share identical symptoms ('Idea voting is not incrementing counts properly') and identical resolution ('Fixedc in Apex for Idea counts'). While similarity scores (0.638-0.647) fall in the moderate range, the semantic and resolution consistency across 8 ticy indicates this is a recurring issue with a known fix. The variation in related objects (WorkOrder/AuthProvider) suggests the problem may manifestt contexts but shares the same root cause.
+🎬 Suggested Action: Review the resolutions from tickets 1991 (resolved), 12798 (resolved), or 9666 (resolved) as they directly address the same syhe same fix. Confirm if your environment matches any of these contexts (e.g., AuthProvider vs. WorkOrder).
+🎫 Primary Match ID: 1991
+❓ Clarifying Questions:
+
+- What specific component or object (e.g., AuthProvider, WorkOrder) is experiencing the voting issue?
+- Have you verified if the Apex code for vote incrementing has been updated in your environment?
+
+C:\Coding\AI\L3_Analyzer_POC>python test_system.py
+🧪 Duplicate Analyzer System Test
+========================================
+🏥 Checking API Health...
+✅ Retrieval API: Running
+✅ Reasoning API: Running
+
+## 🧪 Running: Basic Workflow
+
+🔄 Testing Basic Workflow...
+📡 Calling Retrieval API...
+✅ Found 5 similar tickets
+🧠 Calling Reasoning API...
+✅ Analysis complete!
+🎯 Recommendation: REFER_EXISTING
+📊 Confidence: 0.75
+✅ PASSED
+
+## 🧪 Running: Conversation Context
+
+💬 Testing Conversation Context...
+1️⃣ Initial analysis...
+ℹ️ No conversation context needed
+✅ PASSED
+
+## 📊 Test Results:
+
+✅ Basic Workflow
+✅ Conversation Context
+
+🎯 Overall: 2/2 tests passed
+
+🎉 All tests passed! System is working correctly.
+
+🚀 Ready for production use!
+
+C:\Coding\AI\L3_Analyzer_POC>python text_conversation.py
+python: can't open file 'C:\\Coding\\AI\\L3_Analyzer_POC\\text_conversation.py': [Errno 2] No such file or directory
+
+C:\Coding\AI\L3_Analyzer_POC>python test_conversation.py
+
+## 🏥 Testing Health
+
+✅ Reasoning API Health: 200
+🧠 Testing Conversation Context
+==================================================
+
+## 1️⃣ Initial Analysis
+
+✅ Initial analysis complete!
+🎯 Recommendation: REFER_EXISTING
+💬 Explanation: Both retrieved tickets address 'idea voting not working' with identical symptom descriptions ('not i...
+
+## 2️⃣ Follow-up Analysis
+
+⚠️ No conversation context available for follow-up
+
+C:\Coding\AI\L3_Analyzer_POC>python test_conversation.py
+
+## 🏥 Testing Health
+
+✅ Reasoning API Health: 200
+🧠 Testing Conversation Context
+==================================================
+
+## 1️⃣ Initial Analysis
+
+✅ Initial analysis complete!
+🎯 Recommendation: NEED_MORE_INFO
+💬 Explanation: Both tickets show moderate similarity (0.638-0.647) with identical resolution patterns (Apex voting logic fix) but different related objects (WorkOrder vs AuthProvider). The vector distances (0.35-0.36) suggest they may address similar symptoms in different contexts. The user's issue might overlap with these but requires clarification on whether it involves WorkOrder, AuthProvider, or another component.
+❓ Clarifying Questions:
+
+- Is the voting issue occurring in WorkOrder, AuthProvider, or another Salesforce object?
+- Are there any specific error messages or steps where voting fails?
+
+## 2️⃣ Follow-up Analysis
+
+⚠️ No conversation context available for follow-up
+
+C:\Coding\AI\L3_Analyzer_POC>python test_reasoning.py
+
+## 🏥 Testing Health Endpoints
+
+✅ Retrieval API Health: 200
+✅ Reasoning API Health: 200
+🧠 Testing Reasoning API
+==================================================
+1️⃣ Getting similar tickets for: 'Event invitation is not showing up in the attendee's calendar'
+✅ Found 8 similar tickets
+
+2️⃣ Analyzing with NVIDIA Nemotron-Nano-9B-v2
+📊 Including vector embeddings and similarity metrics...
+Status Code: 200
+✅ Analysis Complete!
+🔍 Vector-enhanced analysis performed
+🎯 Recommendation: REFER_EXISTING
+📊 Confidence: 0.78
+💬 Explanation: All retrieved tickets share identical symptoms (event invitation not appearing in calendar) and resolution (fixed iCal attachment generatioon). While similarity scores (0.762-0.764) fall in the moderate range rather than duplicate threshold (>0.85), the low vector distance (0.236-0.238) and cnonsistent resolution pattern indicate this is likely the same underlying issue. Multiple resolved tickets confirm this fix works.
+🎬 Suggested Action: Verify if the event invitation includes a properly generated iCal attachment. Check email settings or calendar integration configuratiions.
+🎫 Primary Match ID: 11644
+
+C:\Coding\AI\L3_Analyzer_POC>git init
+Initialized empty Git repository in C:/Coding/AI/L3_Analyzer_POC/.git/
+
+C:\Coding\AI\L3_Analyzer_POC>python test_reasoning.py
+
+## 🏥 Testing Health Endpoints
+
+✅ Retrieval API Health: 200
+✅ Reasoning API Health: 200
+🧠 Testing Reasoning API
+==================================================
+1️⃣ Getting similar tickets for: 'Event invitation is not showing up in the attendee's calendar'
+✅ Found 8 similar tickets
+
+2️⃣ Analyzing with NVIDIA Nemotron-Nano-9B-v2
+📊 Including vector embeddings and similarity metrics...
+Status Code: 200
+✅ Analysis Complete!
+🔍 Vector-enhanced analysis performed
+🎯 Recommendation: REFER_EXISTING
+📊 Confidence: 0.75
+💬 Explanation: All retrieved tickets share identical symptoms ('Event invitation not showing in calendar') and resolution ('Fixed iCal attachment generation'). While similarity scores (0.76-0.762) fall in the moderate range, the consistent resolution pattern across multiple resolved tickets (IDs 11551, 15047, 12142, 1401) strongly suggests this is the same underlying issue. Vector distances (0.236-0.238) indicate related but not identical cases, likely due
+to variations in event configurations or attendee environments.
+🎬 Suggested Action: Check if the iCal attachment generation process is functioning correctly for the specific event. Reference resolved tickets (e.g., 11551 or 15047) for troubleshooting steps related to iCal configuration.
+🎫 Primary Match ID: 11551
+
+C:\Coding\AI\L3_Analyzer_POC>python test_reasoning.py
+
+## 🏥 Testing Health Endpoints
+
+✅ Retrieval API Health: 200
+✅ Reasoning API Health: 200
+🧠 Testing Reasoning API
+==================================================
+1️⃣ Getting similar tickets for: 'Event invitation is not showing up in the attendee's calendar'
+✅ Found 8 similar tickets
+🔗 Semantics of retrieved matches:
+Match 1:
+Match 2:
+Match 3:
+Match 4:
+Match 5:
+Match 6:
+Match 7:
+Match 8:
+
+2️⃣ Analyzing with NVIDIA Nemotron-Nano-9B-v2
+📊 Including vector embeddings and similarity metrics...
+Status Code: 200
+✅ Analysis Complete!
+Match 6:
+Match 7:
+Match 8:
+
+2️⃣ Analyzing with NVIDIA Nemotron-Nano-9B-v2
+📊 Including vector embeddings and similarity metrics...
+Status Code: 200
+✅ Analysis Complete!
+Match 7:
+Match 8:
+
+2️⃣ Analyzing with NVIDIA Nemotron-Nano-9B-v2
+📊 Including vector embeddings and similarity metrics...
+Status Code: 200
+✅ Analysis Complete!
+Match 8:
+
+2️⃣ Analyzing with NVIDIA Nemotron-Nano-9B-v2
+📊 Including vector embeddings and similarity metrics...
+Status Code: 200
+✅ Analysis Complete!
+
+2️⃣ Analyzing with NVIDIA Nemotron-Nano-9B-v2
+📊 Including vector embeddings and similarity metrics...
+Status Code: 200
+✅ Analysis Complete!
+2️⃣ Analyzing with NVIDIA Nemotron-Nano-9B-v2
+📊 Including vector embeddings and similarity metrics...
+Status Code: 200
+✅ Analysis Complete!
+📊 Including vector embeddings and similarity metrics...
+Status Code: 200
+✅ Analysis Complete!
+Status Code: 200
+✅ Analysis Complete!
+🔍 Vector-enhanced analysis performed
+🎯 Recommendation: NEED_MORE_INFO
+📊 Confidence: 0.72
+💬 Explanation: All retrieved tickets share identical symptoms (iCal attachment generation issue) and resolution, but the similarity score (0.76) falls in the moderate range. While the root cause appears consistent across tickets, the vector distance (0.236-0.238) suggests potential contextual differences (e.g., Calendar vs. Event objects, team-specific implementations). The resolved status of some tickets indicates the fix exists, but the user's current issue might stem from unapplied patches or environment-specific factors.
+🎬 Suggested Action: Ask the user to confirm if the iCal attachment is being generated correctly, check their calendar app settings, and verify if other attendees face the same issue.
+❓ Clarifying Questions:
+
+- Is the attendee using a specific calendar application (e.g., Outlook, Apple Calendar)?
+- Has the iCal file been manually downloaded or does it fail to sync automatically?
+
+C:\Coding\AI\L3_Analyzer_POC>python test_reasoning.py
+
+## 🏥 Testing Health Endpoints
+
+✅ Retrieval API Health: 200
+✅ Reasoning API Health: 200
+🧠 Testing Reasoning API
+==================================================
+1️⃣ Getting similar tickets for: 'Event invitation is not showing up in the attendee's calendar'
+✅ Found 8 similar tickets
+🔗 Semantics of retrieved matches:
+Match 1:
+❌ Failed to get data from retrieval API: 'float' object has no attribute 'items'
+
+C:\Coding\AI\L3_Analyzer_POC>python test_reasoning.py
+
+## 🏥 Testing Health Endpoints
+
+✅ Retrieval API Health: 200
+✅ Reasoning API Health: 200
+🧠 Testing Reasoning API
+==================================================
+1️⃣ Getting similar tickets for: 'Event invitation is not showing up in the attendee's calendar'
+✅ Found 8 similar tickets
+Match 1:
+ID: 11644
+Score: 0.76408571
+Type: incident
+Status: in development
+Comment: Event invitation is not showing up in the attendee...
+Resolution: Fixed iCal attachment generation for Event invitat...
+
+Match 2:
+ID: 888
+Score: 0.763960719
+Type: problem
+Status: under business approvals
+Comment: Event invitation is not showing up in the attendee...
+Resolution: Fixed iCal attachment generation for Event invitat...
+
+Match 3:
+ID: 11551
+Score: 0.763960719
+Type: problem
+Status: resolved
+Comment: Event invitation is not showing up in the attendee...
+Resolution: Fixed iCal attachment generation for Event invitat...
+
+Match 4:
+ID: 15047
+Score: 0.763960719
+Type: task
+Status: resolved
+Comment: Event invitation is not showing up in the attendee...
+Resolution: Fixed iCal attachment generation for Event invitat...
+
+Match 5:
+ID: 18353
+Score: 0.762280464
+Type: task
+Status: fix identified
+Comment: Event invitation is not showing up in the attendee...
+Resolution: Fixed iCal attachment generation for Event invitat...
+
+Match 6:
+ID: 1401
+Score: 0.762280464
+Type: task
+Status: fix identified
+Comment: Event invitation is not showing up in the attendee...
+Resolution: Fixed iCal attachment generation for Event invitat...
+
+Match 7:
+ID: 4592
+Score: 0.762280464
+Type: problem
+Status: in development
+Comment: Event invitation is not showing up in the attendee...
+Resolution: Fixed iCal attachment generation for Event invitat...
+
+Match 8:
+ID: 12142
+Score: 0.762280464
+Type: task
+Status: resolved
+Comment: Event invitation is not showing up in the attendee...
+Resolution: Fixed iCal attachment generation for Event invitat...
+
+2️⃣ Analyzing with NVIDIA Nemotron-Nano-9B-v2
+📊 Including vector embeddings and similarity metrics...
+Status Code: 200
+✅ Analysis Complete!
+🔍 Vector-enhanced analysis performed
+🎯 Recommendation: REFER_EXISTING
+📊 Confidence: 0.78
+💬 Explanation: Multiple resolved tickets (IDs 11551, 15047, 12142) and active tickets share identical symptoms ('Event invitation not showing in calendar') and resolution ('Fixed iCal attachment generation'). While similarity score (0.76) is moderate, the consistent resolution across tickets suggests this
+is a known issue with a standardized fix. The vector distance (0.236-0.238) indicates related but not identical cases, possibly due to variations in event/calendar configurations.
+🎬 Suggested Action: Verify if the iCal attachment is being generated correctly for the event. Check email delivery logs and calendar app settings (e.g.,
+iCal subscription status).
+🎫 Primary Match ID: 11551
+
+C:\Coding\AI\L3_Analyzer_POC>python test_reasoning.py
+
+## 🏥 Testing Health Endpoints
+
+✅ Retrieval API Health: 200
+✅ Reasoning API Health: 200
+🧠 Testing Reasoning API
+==================================================
+1️⃣ Getting similar tickets for: 'Event invitation is not showing up in the attendee's calendar'
+✅ Found 8 similar tickets
+Match 1:
+ID: 11644
+Score: 0.76408571
+Type: incident
+Status: in development
+Comment: Event invitation is not showing up in the attendee...
+Resolution: Fixed iCal attachment generation for Event invitat...
+
+Match 2:
+ID: 11551
+Score: 0.763960719
+Type: problem
+Status: resolved
+Comment: Event invitation is not showing up in the attendee...
+Resolution: Fixed iCal attachment generation for Event invitat...
+
+Match 3:
+ID: 15047
+Score: 0.763960719
+Type: task
+Status: resolved
+Comment: Event invitation is not showing up in the attendee...
+Resolution: Fixed iCal attachment generation for Event invitat...
+
+Match 4:
+ID: 888
+Score: 0.763960719
+Type: problem
+Status: under business approvals
+Comment: Event invitation is not showing up in the attendee...
+Resolution: Fixed iCal attachment generation for Event invitat...
+
+Match 5:
+ID: 18353
+Score: 0.762280464
+Type: task
+Status: fix identified
+Comment: Event invitation is not showing up in the attendee...
+Resolution: Fixed iCal attachment generation for Event invitat...
+
+Match 6:
+ID: 1401
+Score: 0.762280464
+Type: task
+Status: fix identified
+Comment: Event invitation is not showing up in the attendee...
+Resolution: Fixed iCal attachment generation for Event invitat...
+
+Match 7:
+ID: 12142
+Score: 0.762280464
+Type: task
+Status: resolved
+Comment: Event invitation is not showing up in the attendee...
+Resolution: Fixed iCal attachment generation for Event invitat...
+
+Match 8:
+ID: 4592
+Score: 0.762280464
+Type: problem
+Status: in development
+Comment: Event invitation is not showing up in the attendee...
+Resolution: Fixed iCal attachment generation for Event invitat...
+
+2️⃣ Analyzing with NVIDIA Nemotron-Nano-9B-v2
+📊 Including vector embeddings and similarity metrics...
+Status Code: 200
+✅ Analysis Complete!
+🔍 Vector-enhanced analysis performed
+🎯 Recommendation: REFER_EXISTING
+📊 Confidence: 0.78
+💬 Explanation: Multiple resolved tickets (11551, 15047, 12142, 1401) show identical symptoms and resolution ('Fixed iCal attachment generation for Event
+invitations'), indicating this is a known issue with a standardized fix. While similarity score (0.764) is moderate, the vector distance (0.236) and identical resolution across 4+ tickets suggest high relevance. The related_object (Event/Calendar) aligns with the user's calendar issue.
+🎬 Suggested Action: Check if the same iCal attachment fix applies to their specific configuration. If unresolved, escalate to the ops/business team that
+handled similar cases.
+🎫 Primary Match ID: 11551

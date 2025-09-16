@@ -1,0 +1,146 @@
+
+/* top-level variables or root styles can go here if needed */
+:host {
+    display: block;
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(135deg, #7b2ff2 0%, #f357a8 100%);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.chatgpt-chat-wrapper {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* input centered vertically */
+    align-items: center;     /* centered horizontally */
+    font-family: 'Segoe UI', 'Inter', Arial, sans-serif;
+    padding: 1rem;
+    box-sizing: border-box;
+}
+
+.chatgpt-input-bar {
+    width: min(820px, 80%);
+    margin: 0 auto 1.2rem auto;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    background: rgba(255,255,255,0.12);
+    border-radius: 999px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.14);
+        padding: 0.6rem 1rem;
+    backdrop-filter: blur(10px) saturate(140%);
+    border: 1px solid rgba(255,255,255,0.14);
+}
+
+
+.input-box {
+    flex: 1;
+    font-size: 1.05rem;
+    border-radius: 999px;
+    border: none;
+    padding: 0.9rem 1.2rem; /* increased vertical padding => taller input */
+    background: transparent;
+    transition: border-color 0.15s ease;
+    margin-right: 0.6rem;
+    min-width: 0;
+    line-height: 1.2;
+}
+
+.native-input {
+    -webkit-appearance: none;
+    appearance: none;
+    border: none;
+    background: transparent;
+    width: 100%;
+}
+
+.native-input::placeholder {
+    color: rgba(0,0,0,0.45);
+}
+
+.chatgpt-chat-history {
+    width: min(900px, 86%);
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 0.5rem 1rem 2.5rem 1rem;
+    overflow-y: auto;
+    max-height: 45vh;
+    box-sizing: border-box;
+}
+
+.suggested-panel {
+    width: min(820px, 80%);
+    margin: 0.5rem auto;
+    color: #fff;
+    text-align: left;
+}
+.suggested {
+    background: rgba(255,255,255,0.12);
+    padding: 0.6rem 0.9rem;
+    border-radius: 8px;
+    color: #0b1020;
+}
+.loading {
+    color: rgba(255,255,255,0.9);
+    font-style: italic;
+}
+.error {
+    color: #ffe6e6;
+    background: rgba(0,0,0,0.18);
+    padding: 0.4rem 0.6rem;
+    border-radius: 6px;
+}
+
+.ai {
+    background: linear-gradient(90deg, rgba(255,255,255,0.95) 0%, rgba(255,255,255,0.98) 100%);
+    color: #2d3a5a;
+    margin-right: auto;
+    padding: 0.75rem 1rem;
+    border-radius: 14px 14px 14px 6px;
+    box-shadow: 0 6px 18px rgba(44, 62, 80, 0.08);
+    max-width: 72%;
+    font-size: 1rem;
+    word-break: break-word;
+}
+
+.user {
+    background: linear-gradient(90deg, rgba(255,255,255,0.95) 0%, rgba(230,255,230,1) 100%);
+    color: #1b5e20;
+    margin-left: auto;
+    padding: 0.75rem 1rem;
+    border-radius: 14px 14px 6px 14px;
+    box-shadow: 0 6px 18px rgba(44, 62, 80, 0.08);
+    max-width: 72%;
+    font-size: 1rem;
+    word-break: break-word;
+}
+
+lightning-button {
+    min-width: 90px;
+    font-size: 1.05rem;
+    border-radius: 999px;
+}
+
+.send-btn {
+    background: linear-gradient(90deg, rgba(255,255,255,0.1), rgba(255,255,255,0.06)), #2aace2;
+    color: #fff;
+    border: none;
+    padding: 0.5rem 0.9rem;
+    border-radius: 999px;
+    cursor: pointer;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+    font-weight: 600;
+}
+
+.send-btn:hover { transform: translateY(-1px); }
+
+.send-btn:active { transform: translateY(0); box-shadow: 0 4px 10px rgba(0,0,0,0.12); }
